@@ -1,4 +1,6 @@
- Support Hours: We are available Monday-Friday 9am-5pm Eastern Time
+Welcome to the Cloud Concierge Support wiki!
+
+Support Hours: We are available Monday-Friday 9am-5pm Eastern Time
 
 All Cloud Concierge Support documentation is stored on our Box.com location at: https://ibm.box.com/s/vx5xmj471wc1j0w29k8xknranxx0u8od
 
